@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evorise | Business · Sanat · Moda</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#211813">
+<meta name="description" content="Evorise: iş dünyası, sanat ve moda üzerine sade, seçkin bir dijital dergi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--krem:#F6F0E8;--kagit:#FBF8F3;--kum:#E9DFD2;--murekkep:#2A1F1A;--govde:#5A4B41;--bronz:#A9774A;--bronz-acik:#CDA67C;--koyu:#211813;--cizgi:#E0D4C5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 Inter,system-ui,sans-serif;color:var(--govde);background:var(--kagit);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.sar{max-width:1240px;margin:0 auto;padding:0 40px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.etiket{font:500 12px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--bronz)}
+.dugme{display:inline-flex;align-items:center;gap:12px;padding:16px 30px;border:1px solid var(--murekkep);border-radius:40px;font:500 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--murekkep);transition:.25s}
+.dugme:hover{background:var(--murekkep);color:var(--krem)}
+.dugme.dolu{background:var(--murekkep);color:var(--krem)}
+.dugme.dolu:hover{background:var(--bronz);border-color:var(--bronz)}
+.dugme.acik{border-color:var(--bronz-acik);color:var(--krem)}
+.dugme.acik:hover{background:var(--bronz-acik);color:var(--koyu)}
+
+/* Üst şerit + başlık */
+.ust-serit{background:var(--koyu);color:#cbb9a5;text-align:center;padding:10px 16px;font:500 11px/1.4 Inter,sans-serif;letter-spacing:.28em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:20;background:#fbf8f3f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--cizgi)}
+header .sar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:92px}
+nav{display:flex;gap:34px}
+nav a{font:500 12px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--murekkep);padding:8px 0;border-bottom:1px solid transparent;transition:.2s}
+nav a:hover{border-color:var(--bronz);color:var(--bronz)}
+.marka{text-align:center;color:var(--murekkep)}
+.marka b{display:block;font:500 34px/1 "Cormorant Garamond",serif;letter-spacing:.3em;padding-left:.3em}
+.marka span{display:block;margin-top:7px;font:500 9px/1 Inter,sans-serif;letter-spacing:.42em;padding-left:.42em;color:var(--bronz);text-transform:uppercase}
+.sag{display:flex;justify-content:flex-end;align-items:center;gap:26px}
+.sag a.metin{font:500 12px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--murekkep)}
+.sag .dugme{padding:13px 22px}
+.burger{display:none;width:28px;height:18px;border:0;background:none;position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:var(--murekkep)}
+.burger::before{top:3px}.burger::after{bottom:3px}
+
+/* Kahraman */
+.kahraman{background:radial-gradient(1100px 800px at 78% 40%,#FDFAF6,var(--krem))}
+.kahraman .sar{display:grid;grid-template-columns:1.08fr .92fr;gap:70px;align-items:center;padding-top:84px;padding-bottom:96px}
+.kahraman h1{margin-top:30px;font:400 76px/1.04 "Cormorant Garamond",serif;color:var(--murekkep);letter-spacing:-.01em}
+.kahraman h1 i{color:#8F6238}
+.kahraman .kim{display:flex;align-items:center;gap:18px;margin-top:38px}
+.kahraman .kim::before{content:"";width:56px;height:1px;background:var(--bronz)}
+.kahraman .kim b{font:500 26px/1 "Cormorant Garamond",serif;color:var(--murekkep)}
+.kahraman .kim span{font-size:11px;letter-spacing:.26em}
+.kahraman p{margin-top:26px;max-width:520px;font-size:17px}
+.kahraman .eylem{display:flex;gap:16px;margin-top:40px;flex-wrap:wrap}
+.kemer{position:relative;justify-self:end;width:100%;max-width:500px}
+.kemer::before{content:"";position:absolute;inset:-18px -18px 28px 18px;border:1px solid var(--bronz-acik);border-radius:300px 300px 0 0}
+.kemer img{position:relative;width:100%;aspect-ratio:4/5.2;object-fit:cover;object-position:center 12%;border-radius:300px 300px 0 0;filter:saturate(.88) contrast(1.03)}
+.kemer .not{position:absolute;left:-34px;bottom:64px;background:var(--kagit);padding:18px 24px;box-shadow:0 18px 40px #2a1f1a1f}
+.kemer .not b{display:block;margin-top:9px;font:500 22px/1.1 "Cormorant Garamond",serif;color:var(--murekkep)}
+
+/* Kayan bant */
+.bant{border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);background:var(--kagit);padding:22px 0;text-align:center;font:italic 400 26px/1 "Cormorant Garamond",serif;color:var(--murekkep);white-space:nowrap;overflow:hidden}
+.bant span{margin:0 26px;color:var(--bronz-acik);font-style:normal}
+
+/* Bölüm başı */
+.bolum{padding:104px 0}
+.bolum-bas{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:54px}
+.bolum-bas h2{margin-top:18px;font:400 54px/1.05 "Cormorant Garamond",serif;color:var(--murekkep)}
+.bolum-bas a{font:500 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--murekkep);border-bottom:1px solid var(--bronz);padding-bottom:8px;white-space:nowrap}
+
+/* Bu sayıda kartları */
+.kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.kart{position:relative;display:flex;flex-direction:column;min-height:440px;padding:40px 36px 36px;transition:.3s}
+.kart:hover{transform:translateY(-6px)}
+.kart.t1{background:linear-gradient(160deg,#EFE6DA,#E3D6C6)}
+.kart.t2{background:var(--koyu);color:#cdbcaa}
+.kart.t3{background:linear-gradient(160deg,#F3EAE3,#EADBD0)}
+.kart .no{font:400 64px/1 "Cormorant Garamond",serif;color:var(--bronz-acik)}
+.kart h3{margin-top:auto;font:500 34px/1.12 "Cormorant Garamond",serif;color:var(--murekkep)}
+.kart.t2 h3{color:var(--krem)}
+.kart p{margin-top:16px;font-size:15px;line-height:1.6}
+.kart .oku{margin-top:28px;font:500 11px/1 Inter,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--bronz)}
+.kart.t2 .oku,.kart.t2 .etiket{color:var(--bronz-acik)}
+.kart .etiket{position:absolute;right:36px;top:48px}
+
+/* Dosya */
+.dosya{background:var(--krem)}
+.dosya .sar{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}
+.dosya .kapak{position:relative;max-width:470px}
+.dosya .kapak img{width:100%;box-shadow:0 30px 60px #2a1f1a2b}
+.dosya .kapak::after{content:"";position:absolute;inset:26px -26px -26px 26px;border:1px solid var(--bronz-acik);z-index:-1}
+.dosya .kapak{z-index:0}
+.dosya h2{margin-top:22px;font:italic 400 92px/1 "Cormorant Garamond",serif;color:var(--murekkep)}
+.dosya .alt{margin-top:22px;font:400 30px/1.25 "Cormorant Garamond",serif;color:#6b5546}
+.dosya p{margin-top:26px;max-width:520px}
+.dosya .dugme{margin-top:38px}
+
+/* Alıntı */
+.alinti{background:var(--koyu);color:var(--krem);text-align:center;padding:120px 0}
+.alinti svg{width:30px;height:30px;fill:var(--bronz-acik)}
+.alinti blockquote{margin:34px auto 0;max-width:900px;font:italic 400 72px/1.1 "Cormorant Garamond",serif}
+.alinti .etiket{margin-top:44px;color:var(--bronz-acik)}
+
+/* Sohbetler */
+.videolar{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.video{position:relative;min-height:300px;background:linear-gradient(150deg,#3a2b22,#211813);color:var(--krem);padding:30px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.video.buyuk{min-height:420px;background:linear-gradient(#21181340,#211813f0),url(img/roportaj.jpg) center 15%/cover}
+.video .oynat{position:absolute;left:30px;top:30px;width:58px;height:58px;border:1px solid var(--bronz-acik);border-radius:50%;display:grid;place-items:center}
+.video .oynat::after{content:"";border-left:13px solid var(--bronz-acik);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.video .etiket{color:var(--bronz-acik)}
+.video h3{margin-top:14px;font:500 30px/1.12 "Cormorant Garamond",serif}
+.video.buyuk h3{font-size:42px;max-width:440px}
+
+/* Bülten */
+.bulten{background:linear-gradient(160deg,#EFE6DA,#E4D8C9);text-align:center;padding:110px 0}
+.bulten h2{margin-top:20px;font:400 58px/1.05 "Cormorant Garamond",serif;color:var(--murekkep)}
+.bulten p{margin:20px auto 0;max-width:520px}
+.bulten form{display:flex;gap:12px;justify-content:center;margin-top:40px;flex-wrap:wrap}
+.bulten input{width:340px;max-width:100%;padding:17px 24px;border:1px solid #c9b8a4;border-radius:40px;background:#fbf8f3b3;font:400 15px Inter,sans-serif;color:var(--murekkep);outline:none}
+.bulten input:focus{border-color:var(--bronz)}
+.bulten button{cursor:pointer}
+
+/* Alt bilgi */
+footer{background:var(--koyu);color:#b7a593;padding:84px 0 40px;font-size:14.5px}
+footer .ust{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;padding-bottom:60px;border-bottom:1px solid #3d2f26}
+footer .marka{text-align:left;color:var(--krem)}
+footer .marka b{font-size:38px}
+footer .marka span{color:var(--bronz-acik)}
+footer p{margin-top:24px;max-width:320px;line-height:1.7}
+footer h4{font:500 11px/1 Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--bronz-acik);margin-bottom:22px}
+footer li{list-style:none;margin-bottom:12px}
+footer li a:hover{color:var(--krem)}
+footer .alt{display:flex;justify-content:space-between;gap:20px;padding-top:30px;font-size:12px;letter-spacing:.08em;flex-wrap:wrap}
+
+@media(max-width:1000px){
+ nav,.sag a.metin{display:none}.burger{display:block}
+ header .sar{grid-template-columns:auto 1fr auto;height:76px}
+ .marka b{font-size:26px}.marka span{display:none}.sag .dugme{display:none}
+ .kahraman .sar{grid-template-columns:1fr;gap:56px;padding-top:54px;padding-bottom:72px}
+ .kahraman h1{font-size:50px}.kahraman .kim{flex-wrap:wrap;gap:12px 18px}.kemer{justify-self:center;max-width:380px}.kemer .not{left:-10px}
+ .bolum{padding:72px 0}.bolum-bas{flex-direction:column;align-items:flex-start;margin-bottom:36px}.bolum-bas h2{font-size:40px}
+ .kartlar,.videolar{grid-template-columns:1fr}.kart{min-height:340px}
+ .dosya .sar{grid-template-columns:1fr;gap:60px}.dosya .kapak{max-width:340px;margin:0 auto}.dosya h2{font-size:64px}
+ .alinti{padding:84px 0}.alinti blockquote{font-size:44px}
+ .bulten h2{font-size:42px}.bulten{padding:80px 0}
+ footer .ust{grid-template-columns:1fr 1fr;gap:40px}footer .ust>div:first-child{grid-column:1/-1}
+ .bant{font-size:20px}
+}
+@media(max-width:560px){.sar{padding:0 22px}.kahraman h1{font-size:42px}.ust-serit{font-size:9.5px;letter-spacing:.2em}}
+
+/* ===== Gösterişli katman ===== */
+:root{--altin:linear-gradient(100deg,#9C6B3C 0%,#E9CDA4 28%,#B98A55 50%,#F1DDBD 72%,#9C6B3C 100%)}
+body{overflow-x:hidden}
+.isilti{background:var(--altin);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;animation:isilti 6s linear infinite}
+@keyframes isilti{to{background-position:-240% 0}}
+.ilerleme{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:var(--altin);transform-origin:0 50%;transform:scaleX(0)}
+
+/* Açılış perdesi */
+.perde{position:fixed;inset:0;z-index:100;background:radial-gradient(700px 500px at 50% 50%,#3b2a1f,#170f0b);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;animation:perde-kalk 1s cubic-bezier(.76,0,.24,1) 1.9s forwards}
+.perde b{font:500 clamp(34px,8vw,92px)/1 "Cormorant Garamond",serif;letter-spacing:.34em;padding-left:.34em;opacity:0;animation:belir 1s .15s forwards}
+.perde span{font:500 clamp(9px,1.6vw,12px)/1 Inter,sans-serif;letter-spacing:.5em;padding-left:.5em;color:var(--bronz-acik);text-transform:uppercase;opacity:0;animation:belir .9s .7s forwards}
+.perde i{display:block;width:0;height:1px;background:var(--bronz-acik);animation:cizgi 1s .5s forwards}
+@keyframes perde-kalk{to{transform:translateY(-100%);visibility:hidden}}
+@keyframes belir{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes cizgi{to{width:min(240px,50vw)}}
+
+/* Koyu, ışıltılı kahraman */
+.kahraman{position:relative;overflow:hidden;background:radial-gradient(900px 720px at 76% 38%,#5a3f2b 0,#2a1d16 46%,#170f0b 100%);color:#cdbcaa}
+.kahraman::before{content:"";position:absolute;width:620px;height:620px;left:-180px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,#b9895566,transparent 65%);filter:blur(20px);animation:suzul 14s ease-in-out infinite alternate}
+.kahraman::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 120px);pointer-events:none}
+@keyframes suzul{to{transform:translate(160px,-90px) scale(1.15)}}
+.kahraman .sar{position:relative;z-index:1}
+.kahraman .etiket{color:var(--bronz-acik)}
+.kahraman h1{color:var(--krem);font-size:clamp(42px,6.1vw,84px)}
+.kahraman .kim b{color:var(--krem)}
+.kahraman .kim::before{background:var(--bronz-acik)}
+.kahraman .sar>div:first-child>*{opacity:0;animation:belir .95s cubic-bezier(.2,.7,.2,1) forwards}
+.kahraman .sar>div:first-child>*:nth-child(1){animation-delay:2.25s}
+.kahraman .sar>div:first-child>*:nth-child(2){animation-delay:2.4s}
+.kahraman .sar>div:first-child>*:nth-child(3){animation-delay:2.6s}
+.kahraman .sar>div:first-child>*:nth-child(4){animation-delay:2.75s}
+.kahraman .sar>div:first-child>*:nth-child(5){animation-delay:2.9s}
+.dugme.altin{background:var(--altin);background-size:240% 100%;border-color:transparent;color:#211813;font-weight:600;box-shadow:0 14px 40px #b9895555;animation:isilti 6s linear infinite}
+.dugme.altin:hover{background:var(--altin);background-size:240% 100%;color:#211813;transform:translateY(-3px);box-shadow:0 20px 50px #d9b88777}
+.kemer{opacity:0;animation:kemer-ac 1.3s cubic-bezier(.2,.7,.2,1) 2.3s forwards}
+@keyframes kemer-ac{from{opacity:0;transform:translateY(50px) scale(.94)}to{opacity:1;transform:none}}
+.kemer::before{border-color:#d9b887;box-shadow:0 0 60px #b9895540,inset 0 0 60px #b9895526}
+.kemer img{box-shadow:0 40px 90px #000a}
+.kemer .not{animation:yuz 6s ease-in-out infinite}
+@keyframes yuz{50%{transform:translateY(-10px)}}
+.rozet{position:absolute;right:-46px;top:6%;width:150px;height:150px;z-index:2}
+.rozet svg{width:100%;height:100%;animation:don 24s linear infinite}
+.rozet text{font:500 10.5px Inter,sans-serif;letter-spacing:.3em;fill:#E9CDA4}
+.rozet::after{content:"✦";position:absolute;inset:0;display:grid;place-items:center;font-size:26px;color:#E9CDA4}
+.rozet::before{content:"";position:absolute;inset:14px;border-radius:50%;background:#211813e6;border:1px solid #d9b88766}
+@keyframes don{to{transform:rotate(360deg)}}
+.yz{position:absolute;z-index:1;color:#E9CDA4;font-style:normal;animation:goz 4s ease-in-out infinite;pointer-events:none}
+@keyframes goz{0%,100%{opacity:.1;transform:scale(.6) rotate(0)}50%{opacity:.95;transform:scale(1.15) rotate(45deg)}}
+
+/* Kayan bant */
+.bant{padding:26px 0;font-size:34px;background:var(--koyu);border-color:#3d2f26;color:var(--krem)}
+.bant .iz{display:inline-block;animation:kay 34s linear infinite}
+@keyframes kay{to{transform:translateX(-50%)}}
+
+/* Kaydırınca beliren öğeler */
+.js .g{opacity:0;transform:translateY(46px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .g.gor{opacity:1;transform:none}
+
+/* Kartlar */
+.kart{overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.kart:hover{transform:translateY(-10px);box-shadow:0 34px 70px #2a1f1a33}
+.kart::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--altin);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.kart:hover::after{width:100%}
+.kart .no{background:var(--altin);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:84px;animation:isilti 7s linear infinite}
+.kart.t2{background:radial-gradient(500px 400px at 80% 0,#4a3526,#211813 70%)}
+
+/* Dosya */
+.dosya{position:relative;overflow:hidden}
+.dosya .kapak img{transition:transform .8s cubic-bezier(.2,.7,.2,1);animation:yuz 7s ease-in-out infinite}
+.dosya .kapak:hover img{transform:scale(1.03) rotate(-1deg)}
+.dosya h2{font-size:clamp(60px,8.4vw,112px)}
+
+/* Alıntı */
+.alinti{position:relative;overflow:hidden;background:radial-gradient(800px 500px at 50% 50%,#4a3526,#170f0b 75%)}
+.alinti svg{animation:don 18s linear infinite}
+.alinti blockquote{font-size:clamp(40px,6.4vw,92px)}
+
+/* Videolar */
+.video{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.video:hover{transform:translateY(-8px);box-shadow:0 30px 60px #2a1f1a40}
+.video .oynat::before{content:"";position:absolute;inset:-1px;border:1px solid var(--bronz-acik);border-radius:50%;animation:nabiz 2.4s ease-out infinite}
+@keyframes nabiz{to{transform:scale(1.9);opacity:0}}
+
+/* Mobil menü */
+.burger{cursor:pointer}
+.menu{position:fixed;inset:0;z-index:50;background:radial-gradient(600px 500px at 50% 40%,#3b2a1f,#170f0b);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;opacity:0;visibility:hidden;transition:.45s}
+.menu.acik{opacity:1;visibility:visible}
+.menu a{font:400 40px/1.1 "Cormorant Garamond",serif;color:var(--krem);opacity:0;transform:translateY(20px);transition:.5s}
+.menu.acik a{opacity:1;transform:none}
+.menu.acik a:nth-child(2){transition-delay:.06s}.menu.acik a:nth-child(3){transition-delay:.12s}.menu.acik a:nth-child(4){transition-delay:.18s}.menu.acik a:nth-child(5){transition-delay:.24s}.menu.acik a:nth-child(6){transition-delay:.3s}.menu.acik a:nth-child(7){transition-delay:.36s}
+.menu a.kucuk{margin-top:18px;font:500 12px/1 Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--bronz-acik)}
+.menu button{position:absolute;right:22px;top:24px;border:0;background:none;color:var(--bronz-acik);font:500 12px/1 Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:12px;cursor:pointer}
+
+@media(max-width:1000px){
+ .rozet{right:-14px;top:-26px;width:112px;height:112px}
+ .bant{font-size:24px;padding:18px 0}
+ .kart .no{font-size:68px}
+ .kemer{max-width:340px;margin-top:14px}
+ .kahraman .eylem .dugme{flex:1 1 auto;justify-content:center}
+}
+@media(max-width:560px){
+ .kemer{max-width:78vw}.kemer::before{inset:-12px -12px 22px 12px}.kemer .not{left:-14px;bottom:40px;padding:14px 18px}.kemer .not b{font-size:19px}
+ .bolum-bas h2{font-size:36px}.kart{padding:34px 26px 30px}.kart .etiket{right:26px}
+ .bulten form{flex-direction:column;align-items:stretch}.bulten input{width:100%}.bulten button{justify-content:center}
+ footer .alt{flex-direction:column}
+ .video.buyuk h3{font-size:34px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.perde{display:none}.kahraman .sar>div:first-child>*,.kemer{opacity:1}.js .g{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="perde" aria-hidden="true"><b class="isilti">EVORISE</b><i></i><span lang="en">Business · Sanat · Moda</span></div>
+<div class="ilerleme"></div>
+<div class="menu" id="menu"><button type="button">Kapat ✕</button><a href="#roportaj">Röportajlar</a><a href="#sayi">Bu sayıda</a><a href="#dosya">Sessiz Lüks</a><a href="#sohbetler">Sohbetler</a><a href="#bulten">Abone ol</a><a class="kucuk" href="https://www.instagram.com/theevoris/">Instagram</a></div>
+
+<div class="ust-serit">Aralık 2026 sayısı yayında &nbsp;·&nbsp; Kapak röportajı: Selim Arslan</div>
+
+<header><div class="sar">
+  <nav>
+    <a href="#roportaj">Röportajlar</a><a href="#sayi" lang="en">Business</a><a href="#sayi">Sanat</a><a href="#sayi">Moda</a>
+  </nav>
+  <a class="marka" href="#"><b>EVORISE</b><span lang="en">Business · Sanat · Moda</span></a>
+  <div class="sag">
+    <a class="metin" href="#sohbetler">Sohbetler</a>
+    <a class="metin" href="https://www.instagram.com/theevoris/">Instagram</a>
+    <a class="dugme" href="#bulten">Abone ol</a>
+    <button class="burger" aria-label="Menü"></button>
+  </div>
+</div></header>
+
+<section class="kahraman" id="roportaj"><div class="sar">
+  <div>
+    <div class="etiket">Kapak röportajı &nbsp;·&nbsp; Aralık 2026</div>
+    <h1>Güven, sadece bir poliçe değil, <i class="isilti">bir yaşam stratejisidir.</i></h1>
+    <div class="kim"><div><b>Selim Arslan</b></div><span class="etiket">Sigortara Yönetim Kurulu Başkanı</span></div>
+    <p>Sigortanın bir ürün değil, uzun vadeli bir güven ilişkisi olduğunu savunan Selim Arslan ile kurumların ve bireylerin yarına nasıl hazırlanması gerektiğini konuştuk.</p>
+    <div class="eylem"><a class="dugme altin" href="#sohbetler">Röportajı izle &nbsp;→</a><a class="dugme acik" href="#sayi">Bu sayıda</a></div>
+  </div>
+  <i class="yz" style="left:6%;top:12%;font-size:18px">✦</i><i class="yz" style="left:46%;top:8%;font-size:12px;animation-delay:1.2s">✦</i><i class="yz" style="left:52%;top:78%;font-size:22px;animation-delay:2.1s">✦</i><i class="yz" style="right:4%;top:60%;font-size:14px;animation-delay:.6s">✦</i><i class="yz" style="left:30%;top:90%;font-size:11px;animation-delay:3s">✦</i>
+  <div class="kemer">
+    <div class="rozet" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="daire" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text><textPath href="#daire">KAPAK RÖPORTAJI · ARALIK 2026 · EVORISE ·</textPath></text></svg></div>
+    <img src="img/roportaj.jpg" alt="Selim Arslan">
+    <div class="not"><span class="etiket">Öne çıkan söz</span><b>“Asıl lüks, yarından<br>emin olmaktır.”</b></div>
+  </div>
+</div></section>
+
+<div class="bant" aria-hidden="true"><div class="iz"><b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> <b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> <b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> <b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> <b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> <b lang="en" style="font-weight:400">Business</b> <span>✦</span> Sanat <span>✦</span> Moda <span>✦</span> Yaşam <span>✦</span> Röportaj <span>✦</span> Sohbetler <span>✦</span> </div></div>
+
+<section class="bolum" id="sayi"><div class="sar">
+  <div class="bolum-bas"><div><div class="etiket">Aralık 2026</div><h2>Bu sayıda</h2></div><a href="#">Tüm yazılar &nbsp;→</a></div>
+  <div class="kartlar">
+    <a class="kart t1" href="#"><span class="no">01</span><span class="etiket" lang="en">Business</span><h3>Kurumlar için sigorta neden bir strateji konusudur?</h3><p>Bir yangın, bir siber saldırı ya da tedarik zincirindeki tek bir aksaklık. Hazırlıklı şirketi diğerinden ayıran ne?</p><span class="oku">Devamını oku →</span></a>
+    <a class="kart t2" href="#"><span class="no">02</span><span class="etiket">Moda</span><h3>Sessiz Lüks: gösterişten uzak, kaliteye yakın</h3><p>Logosuz, iddiasız ama kusursuz. Az olanın zarafetine dair bir dosya.</p><span class="oku">Devamını oku →</span></a>
+    <a class="kart t3" href="#"><span class="no">03</span><span class="etiket">Sanat</span><h3>Bu ay görülmesi gereken üç sergi</h3><p>Şehrin galerilerinden, takviminize not etmeniz gereken seçkiler.</p><span class="oku">Devamını oku →</span></a>
+  </div>
+</div></section>
+
+<section class="bolum dosya" id="dosya"><div class="sar">
+  <div class="kapak"><img src="img/kapak_sessiz_luks.jpg" alt="Sessiz Lüks kapağı"></div>
+  <div>
+    <div class="etiket">Dosya &nbsp;·&nbsp; Moda ve yaşam</div>
+    <h2>Sessiz Lüks</h2>
+    <div class="alt">Gösterişten uzak, kaliteye yakın.</div>
+    <p>Gerçek zarafet dikkat çekmeye çalışmaz. Sadelikte, zamansız ayrıntılarda ve gösterişsiz bir yaşamın güzelliğinde bulunur. Çünkü lüks, daha fazlasına sahip olmak değil; gerçekten önemli olanın kıymetini bilmektir.</p>
+    <a class="dugme" href="#">Dosyayı oku &nbsp;→</a>
+  </div>
+</div></section>
+
+<section class="alinti"><div class="sar">
+  <svg viewBox="0 0 24 24"><path d="M12 0c.7 6.6 4.7 10.9 12 12-7.3 1.1-11.3 5.4-12 12-.7-6.6-4.7-10.9-12-12 7.3-1.1 11.3-5.4 12-12z"/></svg>
+  <blockquote class="isilti">Asıl lüks, yarından emin olmaktır.</blockquote>
+  <div class="etiket" lang="en">Evorise &nbsp;·&nbsp; Aralık 2026</div>
+</div></section>
+
+<section class="bolum" id="sohbetler"><div class="sar">
+  <div class="bolum-bas"><div><div class="etiket">YouTube</div><h2>Evorise Sohbetler</h2></div><a href="#">Kanala git &nbsp;→</a></div>
+  <div class="videolar">
+    <a class="video buyuk" href="#"><span class="oynat"></span><span class="etiket">Yeni bölüm</span><h3>Selim Arslan ile güven, risk ve yarın üzerine</h3></a>
+    <a class="video" href="#"><span class="oynat"></span><span class="etiket">Yakında</span><h3>Sahneden perdeye: bir komedyenle samimi sohbet</h3></a>
+    <a class="video" href="#"><span class="oynat"></span><span class="etiket">Yakında</span><h3>Kamera arkası: medyada bir hayat</h3></a>
+  </div>
+</div></section>
+
+<section class="bulten" id="bulten"><div class="sar">
+  <div class="etiket">Bülten</div>
+  <h2>Yeni sayı çıktığında haber verelim</h2>
+  <p>Ayda bir e-posta: yeni röportajlar, dosyalar ve seçkiler. Fazlası yok.</p>
+  <form onsubmit="return false"><input type="email" placeholder="E-posta adresiniz" aria-label="E-posta adresiniz"><button class="dugme dolu" type="submit">Abone ol</button></form>
+</div></section>
+
+<footer><div class="sar">
+  <div class="ust">
+    <div><div class="marka"><b>EVORISE</b><span lang="en">Business · Sanat · Moda</span></div><p>İş dünyası, sanat ve moda üzerine sade, seçkin bir dijital dergi.</p></div>
+    <div><h4>Dergi</h4><ul><li><a href="#roportaj">Röportajlar</a></li><li><a href="#sayi" lang="en">Business</a></li><li><a href="#sayi">Sanat</a></li><li><a href="#sayi">Moda</a></li></ul></div>
+    <div><h4>Evorise</h4><ul><li><a href="#">Hakkımızda</a></li><li><a href="#">Künye</a></li><li><a href="#">Reklam ve iş birliği</a></li><li><a href="#">İletişim</a></li></ul></div>
+    <div><h4>Takip edin</h4><ul><li><a href="https://www.instagram.com/theevoris/">Instagram</a></li><li><a href="#sohbetler">YouTube</a></li><li><a href="#bulten">Bülten</a></li></ul></div>
+  </div>
+  <div class="alt"><span>© 2026 Evorise. Tüm hakları saklıdır.</span><span>Gizlilik &nbsp;·&nbsp; Çerezler &nbsp;·&nbsp; KVKK</span></div>
+</div></footer>
+
+<script>
+(function(){
+  var d=document,k=d.documentElement;k.classList.add('js');
+  var h=d.querySelectorAll('.bolum-bas,.kart,.dosya .sar>div,.alinti .sar>*,.video,.bulten .sar>*,footer .ust>div');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);t.classList.add('gor');
+      setTimeout(function(){t.classList.remove('g','gor');t.style.transitionDelay=''},1500)})},{threshold:.12});
+    h.forEach(function(e){e.classList.add('g');e.style.transitionDelay=(Array.prototype.indexOf.call(e.parentNode.children,e)%4*.13)+'s';io.observe(e)});
+  }
+  var bar=d.querySelector('.ilerleme'),img=d.querySelector('.kemer img'),tik=false;
+  addEventListener('scroll',function(){if(tik)return;tik=true;requestAnimationFrame(function(){tik=false;
+    var m=k.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')';
+    if(img&&innerWidth>1000&&scrollY<900)img.style.transform='translateY('+(scrollY*.06)+'px) scale(1.04)';})},{passive:true});
+  var menu=d.getElementById('menu');
+  function ac(a){menu.classList.toggle('acik',a);d.body.style.overflow=a?'hidden':''}
+  d.querySelector('.burger').addEventListener('click',function(){ac(true)});
+  menu.addEventListener('click',function(e){if(e.target.closest('a,button'))ac(false)});
+})();
+</script>
+</body>
+</html>
