@@ -239,7 +239,7 @@ body{overflow-x:hidden}
 .menu.acik{opacity:1;visibility:visible}
 .menu a{font:400 40px/1.1 "Cormorant Garamond",serif;color:var(--krem);opacity:0;transform:translateY(20px);transition:.5s}
 .menu.acik a{opacity:1;transform:none}
-.menu.acik a:nth-child(2){transition-delay:.06s}.menu.acik a:nth-child(3){transition-delay:.12s}.menu.acik a:nth-child(4){transition-delay:.18s}.menu.acik a:nth-child(5){transition-delay:.24s}.menu.acik a:nth-child(6){transition-delay:.3s}.menu.acik a:nth-child(7){transition-delay:.36s}
+.menu.acik a:nth-child(2){transition-delay:.06s}.menu.acik a:nth-child(3){transition-delay:.12s}.menu.acik a:nth-child(4){transition-delay:.18s}.menu.acik a:nth-child(5){transition-delay:.24s}.menu.acik a:nth-child(6){transition-delay:.3s}.menu.acik a:nth-child(7){transition-delay:.36s}.menu.acik a:nth-child(8){transition-delay:.42s}
 .menu a.kucuk{margin-top:18px;font:500 12px/1 Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--bronz-acik)}
 .menu button{position:absolute;right:22px;top:24px;border:0;background:none;color:var(--bronz-acik);font:500 12px/1 Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:12px;cursor:pointer}
 
@@ -258,18 +258,37 @@ body{overflow-x:hidden}
  .video.buyuk h3{font-size:34px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.perde{display:none}.kahraman .sar>div:first-child>*,.kemer{opacity:1}.js .g{opacity:1;transform:none}}
+
+/* Söyleşi bölümü */
+.soylesi{position:relative;overflow:hidden;background:radial-gradient(900px 700px at 22% 50%,#4a3526 0,#2a1d16 50%,#170f0b 100%);color:#cdbcaa}
+.soylesi .sar{display:grid;grid-template-columns:.86fr 1.14fr;gap:84px;align-items:center}
+.soylesi .portre{position:relative;max-width:440px;aspect-ratio:4/5;border-radius:300px 300px 0 0;overflow:hidden;background:radial-gradient(circle at 50% 40%,#b58a5c,#7a5638 48%,#3a2a20 100%);box-shadow:0 40px 90px #0009}
+.soylesi .portre img{position:absolute;left:50%;top:0;width:118%;max-width:none;transform:translateX(-50%);filter:saturate(.9)}
+.soylesi .portre::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(#170f0b00,#170f0bcc)}
+.soylesi .cerceve{position:relative;justify-self:center;width:100%;max-width:440px}
+.soylesi .cerceve::before{content:"";position:absolute;inset:-18px 18px 28px -18px;border:1px solid #d9b887;border-radius:300px 300px 0 0}
+.soylesi .etiket{color:var(--bronz-acik)}
+.soylesi h2{margin-top:22px;font:400 clamp(52px,7vw,96px)/1 "Cormorant Garamond",serif;color:var(--krem)}
+.soylesi .alt{margin-top:14px;font:italic 400 clamp(28px,3.4vw,44px)/1.15 "Cormorant Garamond",serif}
+.soylesi .kim{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:34px}
+.soylesi .kim::before{content:"";width:56px;height:1px;background:var(--bronz-acik)}
+.soylesi .kim b{font:500 28px/1 "Cormorant Garamond",serif;color:var(--krem)}
+.soylesi .kim span{font-size:12px;letter-spacing:.26em}
+.soylesi p{margin-top:26px;max-width:560px}
+.soylesi .dugme{margin-top:38px}
+@media(max-width:1000px){.soylesi .sar{grid-template-columns:1fr;gap:56px}.soylesi .cerceve{max-width:320px}}
 </style>
 </head>
 <body>
 <div class="perde" aria-hidden="true"><b class="isilti">EVORISE</b><i></i><span lang="en">Business · Sanat · Moda</span></div>
 <div class="ilerleme"></div>
-<div class="menu" id="menu"><button type="button">Kapat ✕</button><a href="#roportaj">Röportajlar</a><a href="#sayi">Bu sayıda</a><a href="#dosya">Sessiz Lüks</a><a href="#sohbetler">Sohbetler</a><a href="#bulten">Abone ol</a><a class="kucuk" href="https://www.instagram.com/theevoris/">Instagram</a></div>
+<div class="menu" id="menu"><button type="button">Kapat ✕</button><a href="#roportaj">Röportajlar</a><a href="#soylesi">Söyleşi</a><a href="#sayi">Bu sayıda</a><a href="#dosya">Sessiz Lüks</a><a href="#sohbetler">Sohbetler</a><a href="#bulten">Abone ol</a><a class="kucuk" href="https://www.instagram.com/theevoris/">Instagram</a></div>
 
 <div class="ust-serit">Aralık 2026 sayısı yayında &nbsp;·&nbsp; Kapak röportajı: Selim Arslan</div>
 
 <header><div class="sar">
   <nav>
-    <a href="#roportaj">Röportajlar</a><a href="#sayi" lang="en">Business</a><a href="#sayi">Sanat</a><a href="#sayi">Moda</a>
+    <a href="#roportaj">Röportajlar</a><a href="#soylesi">Söyleşi</a><a href="#sayi" lang="en">Business</a><a href="#sayi">Sanat</a><a href="#sayi">Moda</a>
   </nav>
   <a class="marka" href="#"><b>EVORISE</b><span lang="en">Business · Sanat · Moda</span></a>
   <div class="sag">
@@ -304,6 +323,18 @@ body{overflow-x:hidden}
     <a class="kart t1" href="#"><span class="no">01</span><span class="etiket" lang="en">Business</span><h3>Kurumlar için sigorta neden bir strateji konusudur?</h3><p>Bir yangın, bir siber saldırı ya da tedarik zincirindeki tek bir aksaklık. Hazırlıklı şirketi diğerinden ayıran ne?</p><span class="oku">Devamını oku →</span></a>
     <a class="kart t2" href="#"><span class="no">02</span><span class="etiket">Moda</span><h3>Sessiz Lüks: gösterişten uzak, kaliteye yakın</h3><p>Logosuz, iddiasız ama kusursuz. Az olanın zarafetine dair bir dosya.</p><span class="oku">Devamını oku →</span></a>
     <a class="kart t3" href="#"><span class="no">03</span><span class="etiket">Sanat</span><h3>Bu ay görülmesi gereken üç sergi</h3><p>Şehrin galerilerinden, takviminize not etmeniz gereken seçkiler.</p><span class="oku">Devamını oku →</span></a>
+  </div>
+</div></section>
+
+<section class="bolum soylesi" id="soylesi"><div class="sar">
+  <div class="cerceve"><div class="portre"><img src="img/ayse_gunsel.png" alt="Prof. Dr. Ayşe Günsel"></div></div>
+  <div>
+    <div class="etiket">Söyleşi &nbsp;·&nbsp; Aralık 2026</div>
+    <h2>Etkili İletişim</h2>
+    <div class="alt isilti">Anlamak ve Anlaşılmak Üzerine</div>
+    <div class="kim"><b>Prof. Dr. Ayşe Günsel</b><span class="etiket">Emav Akademi</span></div>
+    <p>Etkili iletişimin ne olduğunu, hangi tekniklerle güçlendirilebileceğini ve dijital çağda neler değiştiğini Prof. Dr. Ayşe Günsel ile konuştuk.</p>
+    <a class="dugme altin" href="ayse-gunsel.html">Söyleşiyi oku &nbsp;→</a>
   </div>
 </div></section>
 
@@ -353,7 +384,7 @@ body{overflow-x:hidden}
 <script>
 (function(){
   var d=document,k=d.documentElement;k.classList.add('js');
-  var h=d.querySelectorAll('.bolum-bas,.kart,.dosya .sar>div,.alinti .sar>*,.video,.bulten .sar>*,footer .ust>div');
+  var h=d.querySelectorAll('.bolum-bas,.kart,.dosya .sar>div,.soylesi .sar>div,.alinti .sar>*,.video,.bulten .sar>*,footer .ust>div');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);t.classList.add('gor');
       setTimeout(function(){t.classList.remove('g','gor');t.style.transitionDelay=''},1500)})},{threshold:.12});
