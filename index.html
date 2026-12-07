@@ -279,6 +279,14 @@ body{overflow-x:hidden}
 @media(max-width:1000px){.soylesi .sar{grid-template-columns:1fr;gap:56px}.soylesi .cerceve{max-width:320px}}
 @media(max-width:1240px){nav,.sag a.metin,.sag .dugme{display:none}.burger{display:block}}
 .kahraman .kim b,.soylesi .kim b{white-space:nowrap}
+.soylesi .portre.foto img{left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:none;filter:saturate(.92)}
+.soylesi.ters{background:radial-gradient(900px 700px at 78% 50%,#4a3526 0,#2a1d16 50%,#170f0b 100%);border-top:1px solid #ffffff14}
+.soylesi.ters .sar{grid-template-columns:1.14fr .86fr}
+.soylesi.ters .cerceve{order:2}
+.soylesi.ters .cerceve::before{inset:-18px -18px 28px 18px}
+.soylesi h2.uzun{font-size:clamp(44px,5.6vw,78px);line-height:1.02}
+.soylesi p.soz{font:italic 400 clamp(24px,2.6vw,32px)/1.3 "Cormorant Garamond",serif;color:var(--krem)}
+@media(max-width:1000px){.soylesi.ters .sar{grid-template-columns:1fr}.soylesi.ters .cerceve{order:0}}
 </style>
 </head>
 <body>
@@ -329,7 +337,7 @@ body{overflow-x:hidden}
 </div></section>
 
 <section class="bolum soylesi" id="soylesi"><div class="sar">
-  <div class="cerceve"><div class="portre"><img src="img/ayse_gunsel.png" alt="Prof. Dr. Ayşe Günsel"></div></div>
+  <div class="cerceve"><div class="portre"><img src="img/ayse_gunsel.webp" alt="Prof. Dr. Ayşe Günsel"></div></div>
   <div>
     <div class="etiket">Söyleşi &nbsp;·&nbsp; Aralık 2026</div>
     <h2>Etkili İletişim</h2>
@@ -337,6 +345,17 @@ body{overflow-x:hidden}
     <div class="kim"><b>Prof. Dr. Ayşe Günsel</b><span class="etiket">Emav Akademi</span></div>
     <p>Etkili iletişimin ne olduğunu, hangi tekniklerle güçlendirilebileceğini ve dijital çağda neler değiştiğini Prof. Dr. Ayşe Günsel ile konuştuk.</p>
     <a class="dugme altin" href="ayse-gunsel.html">Söyleşiyi oku &nbsp;→</a>
+  </div>
+</div></section>
+
+<section class="bolum soylesi ters" id="soylesi-2"><div class="sar">
+  <div class="cerceve"><div class="portre foto"><img src="img/emine_ozgur.jpg" alt="Hâkim Emine Özgür"></div></div>
+  <div>
+    <div class="etiket">Söyleşi &nbsp;·&nbsp; Aralık 2026</div>
+    <h2 class="uzun">Kürsünün Arkasındaki Kadın</h2>
+    <div class="kim"><b>Hâkim Emine Özgür</b></div>
+    <p class="soz">“Hâkimliği, herkesin sesinin duyulduğu bir yer olduğu için seçtim.”</p>
+    <a class="dugme altin" href="emine-ozgur.html">Söyleşiyi oku &nbsp;→</a>
   </div>
 </div></section>
 
