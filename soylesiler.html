@@ -3,8 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Söyleşiler | Evorise</title>
-<meta name="robots" content="noindex">
+<title>Röportaj ve Söyleşiler | Evorise</title>
+<link rel="canonical" href="https://evorise.com.tr/soylesiler">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/ikon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evorise">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Röportaj ve Söyleşiler | Evorise">
+<meta property="og:description" content="Evorise söyleşileri.">
+<meta property="og:url" content="https://evorise.com.tr/soylesiler">
+<meta property="og:image" content="https://evorise.com.tr/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#211813">
 <meta name="description" content="Evorise söyleşileri.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -92,11 +105,11 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .kahraman.tek .sar{grid-template-columns:1fr;text-align:center;padding-top:84px;padding-bottom:90px}
 .kahraman.tek h1{font-size:clamp(52px,7vw,96px)}
 .portre.foto img{left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:none;filter:saturate(.92)}
-.liste{display:grid;grid-template-columns:1fr 1fr;gap:70px 64px;padding-top:96px;padding-bottom:110px}
+.liste{display:grid;grid-template-columns:repeat(3,1fr);gap:70px 48px;padding-top:96px;padding-bottom:110px}
 .liste .oge{display:block;text-align:center}
-.liste .portre{max-width:340px;margin:0 auto 34px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.liste .portre{max-width:300px;margin:0 auto 34px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .liste .oge:hover .portre{transform:translateY(-8px)}
-.liste h2{margin-top:16px;font:500 clamp(30px,3.2vw,42px)/1.1 "Cormorant Garamond",serif;color:var(--murekkep)}
+.liste h2{margin-top:16px;font:500 clamp(26px,2.5vw,34px)/1.12 "Cormorant Garamond",serif;color:var(--murekkep)}
 .liste .ad{margin-top:12px;font:500 23px/1.2 "Cormorant Garamond",serif}
 .liste .oku{display:inline-block;margin-top:22px;padding-bottom:6px;border-bottom:1px solid var(--bronz);font:500 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--bronz)}
 .metin{padding-top:84px;padding-bottom:110px}
@@ -120,11 +133,18 @@ footer .sar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section class="kahraman tek"><div class="sar"><div>
   <div class="etiket">Evorise &nbsp;·&nbsp; Aralık 2026</div>
-  <h1>Söyleşiler</h1>
+  <h1>Röportaj ve Söyleşiler</h1>
   <div class="alt isilti">Alanında söz sahibi isimlerle</div>
 </div></div></section>
 
 <main class="sar liste">
+  <a class="oge g" href="/selim-arslan">
+    <div class="portre foto"><img src="img/roportaj.jpg" alt="Selim Arslan"></div>
+    <div class="etiket">Kapak röportajı</div>
+    <h2>Güven, sadece bir poliçe değil, bir yaşam stratejisidir.</h2>
+    <div class="ad">Selim Arslan</div>
+    <span class="oku">Röportajı oku &nbsp;→</span>
+  </a>
   <a class="oge g" href="/ayse-gunsel">
     <div class="portre"><img src="img/ayse_gunsel.webp" alt="Prof. Dr. Ayşe Günsel"></div>
     <div class="etiket">Söyleşi</div>

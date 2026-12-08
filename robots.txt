@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evorise.com.tr/sitemap.xml
